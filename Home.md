@@ -10,6 +10,7 @@ Red links denote unwritten articles.
 * [[An overview of the architecture | Architecture-Overview]]
 
 # Glossary
-**Area** - A county, municipality or avalanche region.
-**Warning** - A warning contains information about the flood, landslide or avalanche status for one specific area for one specific day.
-**Forecast** - Warnings for the next three days.
+**Area** - A county, municipality or avalanche region.  
+**Warning** - A warning contains information about  
+the flood, landslide or avalanche status for one specific area for one specific day.  
+**Forecast** - Warnings for the next three days.  
