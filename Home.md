@@ -4,7 +4,7 @@ Red links denote unwritten articles.
 
 # For users at NVE
 * [[Adding, removing or updating areas in the Parse backend | Updating-Areas]]
-* [[Send manual push notifications | Push-Notifications]]
+* [[Sending manual push notifications | Push-Notifications]]
 
 # For developers
 * [[An overview of the architecture | Architecture-Overview]]
