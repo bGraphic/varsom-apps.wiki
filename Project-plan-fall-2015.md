@@ -1,5 +1,5 @@
 # Timefordeling
-SUM: 270
+SUM: 270  
 Må justeres etter hvor mange timer som står igjen.
 
 **Uke 35: Augustish**  
