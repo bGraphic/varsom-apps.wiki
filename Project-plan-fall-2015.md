@@ -1,19 +1,21 @@
-Timefordeling: 270 timer
+# Timefordeling
+SUM: 270
+Må justeres etter hvor mange timer som står igjen.
 
-Uke 35: Augustish
-* 1 uke * 4 dager/uke * 7.5 timer/dag = 30 timer
+**Uke 35: Augustish**  
+1 uke * 4 dager/uke * 7.5 timer/dag = 30 timer
 
-Uke 36 - uke 40: Septemberish
-* 4 uker * 3 dager/uke * 7.5 timer/dag = 90 timer
+**Uke 36 - uke 40: Septemberish**  
+4 uker * 3 dager/uke * 7.5 timer/dag = 90 timer
 
-Uke 41 - uke 44: Octoberish
-* 4 uker * 2 dager/uke * 7.5 timer/dag = 60 timer
+**Uke 41 - uke 44: Octoberish**  
+4 uker * 2 dager/uke * 7.5 timer/dag = 60 timer
 
-Uke 45 - uke 48: Novemberish
-* 3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
+**Uke 45 - uke 48: Novemberish**   
+3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
 
-Uke 49 - uke 51: Desemberish
-* 3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
+**Uke 49 - uke 51: Desemberish**  
+3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
 
 # Features prioritized
 
