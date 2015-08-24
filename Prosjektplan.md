@@ -17,7 +17,7 @@ Må justeres etter hvor mange timer som står igjen.
 **Uke 49 - uke 51: Desemberish**  
 3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
 
-# Features prioritized
+# Oppgaver i prioritert rekkefølge
 
 1. Visning av flom/jordskred-varslinger | hybrid.
 2. Favoritter og pushvarsler for kommuner og fylker | hybrid.
