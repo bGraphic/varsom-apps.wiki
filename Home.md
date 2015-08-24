@@ -2,11 +2,16 @@ Welcome to the varsom-apps wiki!
 
 Red links denote unwritten articles.
 
-# For users at NVE
+# Project management
+* [[Plan for fall 2015 | Fall 2015]]
+
+# Documentation
+
+## For users at NVE
 * [[Adding, removing or updating areas in the Parse backend | Updating-Areas]]
 * [[Sending manual push notifications | Push-Notifications]]
 
-# For developers
+## For developers
 * [[An overview of the architecture | Architecture-Overview]]
 * [[Design profile (colors, logo ect) | Design-Profile]]
 
