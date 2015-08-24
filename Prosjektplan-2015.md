@@ -1,5 +1,5 @@
 # Timer
-Brukt så langt: 54,5 timer
+Brukt så langt: 54,5 timer  
 Står igjen: 245,5 timer
 
 Plan for høsten 2015 (uke 35 til 50) er 2 dager per uke:  
