@@ -1,21 +1,9 @@
-# Timefordeling
-SUM: 270  
-Må justeres etter hvor mange timer som står igjen.
+# Timer
+Brukt så langt: 54,5 timer
+Står igjen: 245,5 timer
 
-**Uke 35: Augustish**  
-1 uke * 4 dager/uke * 7.5 timer/dag = 30 timer
-
-**Uke 36 - uke 40: Septemberish**  
-4 uker * 3 dager/uke * 7.5 timer/dag = 90 timer
-
-**Uke 41 - uke 44: Octoberish**  
-4 uker * 2 dager/uke * 7.5 timer/dag = 60 timer
-
-**Uke 45 - uke 48: Novemberish**   
-3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
-
-**Uke 49 - uke 51: Desemberish**  
-3 uker * 2 dager/uke * 7.5 timer/dag = 45 timer
+Plan for høsten 2015 (uke 35 til 50) er 2 dager per uke:  
+16 uker * 2 dager/uke * 7,5 timer: 240 timer.
 
 # Oppgaver i prioritert rekkefølge
 
