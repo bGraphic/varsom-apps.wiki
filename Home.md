@@ -3,7 +3,8 @@ Welcome to the varsom-apps wiki!
 Red links denote unwritten articles.
 
 # Project management
-* [[Plan for fall 2015 | Prosjektplan-2015]] (in Norwegian)
+* [[Plan for 2016 | Prosjektplan-2016]] (in Norwegian)
+* [[Plan for fall 2015 | Prosjektplan-2015]] (in Norwegian, no longer valid)
 
 # Documentation
 
