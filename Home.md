@@ -15,7 +15,7 @@ Red links denote unwritten articles.
 ## For developers
 * [[An overview of the architecture | Architecture-Overview]]
 * [[Design profile (colors, logo ect) | Design-Profile]]
-* [[Interaction notes | Interaction-Notes]]
+* [[Sort order of counties, municipalities and avalanche regions | Sort-order-of-areas]]
 
 # Glossary
 **Area** - A county, municipality or avalanche region.  
